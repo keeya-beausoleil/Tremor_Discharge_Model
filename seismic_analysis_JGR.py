@@ -196,7 +196,7 @@ sites_utm_LC.to_csv("sites_data.csv", index=False)  # index=False avoids saving 
 
 #%%
 
-# Amplitude correction for rayleigh waves
+# Amplitude correction for body waves
 freq = (1.5+10)/2 # should this be the average frequency we witness in the observations or average of range? 
 Q = 71 
 v = 1800 
@@ -287,7 +287,7 @@ sites_utm_WOLV["tot_dist_m"] = np.sqrt(sites_utm_WOLV["lat_dist_m"]**2 + sites_u
 print(sites_utm_WOLV[["Site", "ice_thickness", "lat_dist_m", "tot_dist_m","closest_lon","closest_lat"]])
 
 # %%
-# correction for attenuation of Rayleigh waves
+# correction for attenuation of body waves
 freq = (1.5+10)/2 
 Q = 71 
 v = 1800 
@@ -362,6 +362,7 @@ plt.show()
 
 print(sites_utm_MEND[["Site", "ice_thickness", "lat_dist_m", "tot_dist_m","closest_lon","closest_lat"]])
 
+# amplitude correction for body waves
 freq = (1.5+10)/2 
 Q = 71 
 v = 1800 
